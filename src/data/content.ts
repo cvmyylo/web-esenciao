@@ -152,7 +152,7 @@ export const SITE_CONTENT: Record<
       route: "LA RUTA",
     },
     hero: {
-      location: "MESA CLANDESTINA · SANTIAGO, CHILE",
+      location: "MESA CLANDESTINA · LIMACHE, CHILE",
       handle: "@VITINO_EO",
       scrollHint: "DESLIZAR",
     },
@@ -214,7 +214,7 @@ export const SITE_CONTENT: Record<
       policyP1:
         "Nuestras cenas clandestinas se realizan en ediciones limitadas de jueves a sábado, con un único turno a las 20:30 horas y capacidad máxima de 14 personas por noche.",
       policyP2:
-        "La ubicación secreta en Santiago y las indicaciones de ingreso se envían por mensaje directo y correo electrónico 24 horas antes de la cena.",
+        "La ubicación secreta en Limache y las indicaciones de ingreso se envían por mensaje directo y correo electrónico 24 horas antes de la cena.",
       policyP3:
         "Toda la propuesta es 100% orgánica y de estación. Para grupos privados o restricciones alimentarias, avísanos con al menos 72 horas de anticipación a reservas@esenciao.cl.",
       formHeading: "SOLICITUD DE CUPO",
@@ -490,7 +490,7 @@ export const SITE_CONTENT: Record<
         {
           question: "¿Cómo funciona una cena clandestina en Esencia O?",
           answer:
-            "Abrimos una mesa única e íntima para un máximo de 14 personas en un espacio privado de Santiago. Todos los comensales comienzan juntos a las 20:30 horas para recorrer los 12 tiempos al ritmo de la cocina y el relato de cada origen.",
+            "Abrimos una mesa única e íntima para un máximo de 14 personas en un espacio privado de Limache. Todos los comensales comienzan juntos a las 20:30 horas para recorrer los 12 tiempos al ritmo de la cocina y el relato de cada origen.",
         },
         {
           question: "¿Cuándo y cómo recibo la dirección secreta?",
@@ -521,7 +521,7 @@ export const SITE_CONTENT: Record<
           label: "UBICACIÓN",
           lines: [
             { text: "Mesa Clandestina · Coordenadas secretas" },
-            { text: "Santiago, Región Metropolitana (Chile)" },
+            { text: "Limache, Región de Valparaíso (Chile)" },
             { text: "Dirección revelada 24 h antes de cada cena." },
           ],
         },
@@ -558,7 +558,7 @@ export const SITE_CONTENT: Record<
         { label: "La Ruta de Vitiño", href: "/la-ruta" },
         { label: "Política de Reservas", href: "/reservas" },
       ],
-      address: "Mesa Clandestina · Santiago, Chile.",
+      address: "Mesa Clandestina · Limache, Chile.",
       contactLine: "reservas@esenciao.cl",
       scheduleTitle: "Cenas Clandestinas",
       scheduleLines: [
@@ -578,7 +578,7 @@ export const SITE_CONTENT: Record<
       route: "THE ROUTE",
     },
     hero: {
-      location: "CLANDESTINE TABLE · SANTIAGO, CHILE",
+      location: "CLANDESTINE TABLE · LIMACHE, CHILE",
       handle: "@VITINO_EO",
       scrollHint: "SCROLL",
     },
@@ -640,7 +640,7 @@ export const SITE_CONTENT: Record<
       policyP1:
         "Our clandestine dinners take place in limited editions from Thursday to Saturday, with a single seating at 20:30 and a maximum capacity of 14 guests per evening.",
       policyP2:
-        "The secret location in Santiago and arrival notes are sent via email and direct message 24 hours before dinner.",
+        "The secret location in Limache and arrival notes are sent via email and direct message 24 hours before dinner.",
       policyP3:
         "The entire menu is 100% organic and seasonal. For private tables or dietary adaptations, please let us know at least 72 hours in advance at reservas@esenciao.cl.",
       formHeading: "SEAT REQUEST",
@@ -916,7 +916,7 @@ export const SITE_CONTENT: Record<
         {
           question: "How does a clandestine dinner at Esencia O work?",
           answer:
-            "We open a single intimate table for up to 14 guests inside a private space in Santiago. Everyone begins together at 20:30 to experience all 12 courses in sync with the kitchen and the story of each territory.",
+            "We open a single intimate table for up to 14 guests inside a private space in Limache. Everyone begins together at 20:30 to experience all 12 courses in sync with the kitchen and the story of each territory.",
         },
         {
           question: "When and how do I receive the secret address?",
@@ -947,7 +947,7 @@ export const SITE_CONTENT: Record<
           label: "LOCATION",
           lines: [
             { text: "Clandestine Table · Secret coordinates" },
-            { text: "Santiago, Metropolitan Region (Chile)" },
+            { text: "Limache, Valparaíso Region (Chile)" },
             { text: "Address revealed 24 h prior to each dinner." },
           ],
         },
@@ -984,7 +984,7 @@ export const SITE_CONTENT: Record<
         { label: "La Ruta de Vitiño", href: "/la-ruta" },
         { label: "Reservation Policy", href: "/reservas" },
       ],
-      address: "Clandestine Table · Santiago, Chile.",
+      address: "Clandestine Table · Limache, Chile.",
       contactLine: "reservas@esenciao.cl",
       scheduleTitle: "Clandestine Dinners",
       scheduleLines: [
